@@ -1,0 +1,26 @@
+SCL_PIN = 15
+SDA_PIN = 14
+
+ENCODER_CLK = 10
+ENCODER_DT = 11
+ENCODER_SW = 12
+
+SW_BACK = 7
+
+HEART_SENSOR_PIN = 26
+SAMPLE_RATE = 250
+
+LED_PIN = 22
+
+WIFI_SSID = "KME_751G10"
+WIFI_PASSWORD = "Hardwareproject25"
+
+MQTT_BROKER = "192.168.10.253"
+MQTT_PORT = 21883
+MQTT_TOPIC = b"hrv/group10"
+CLIENT_ID = "group10_pico"
+
+KUBIOS_REQUEST_TOPIC = b"kubios/request"
+KUBIOS_RESPONSE_TOPIC = b"kubios/response"
+
+PATIENTS = ["Savy", "Prabh", "Smit", "Pratham"]
